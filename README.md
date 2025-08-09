@@ -28,6 +28,6 @@ Este projeto está alinhado com a **Objetivo de Desenvolvimento Sustentável (OD
 
 Este projeto está licenciado sob a Licença MIT - consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
 
-## Contato
+## Contato🤝
 
 Para dúvidas ou mais informações, entre em contato com [1352414690@ulife.com.br](mailto:1352414690@ulife.com.br).
